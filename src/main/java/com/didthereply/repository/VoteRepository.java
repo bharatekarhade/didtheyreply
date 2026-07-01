@@ -1,8 +1,8 @@
-package com.didthereply.Repository;
+package com.didthereply.repository;
 
-import com.didthereply.Entity.Company;
-import com.didthereply.Entity.Vote;
-import com.didthereply.Entity.VoteStatus;
+import com.didthereply.entity.Company;
+import com.didthereply.entity.Vote;
+import com.didthereply.entity.VoteStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

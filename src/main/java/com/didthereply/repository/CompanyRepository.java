@@ -1,6 +1,6 @@
-package com.didthereply.Repository;
+package com.didthereply.repository;
 
-import com.didthereply.Entity.Company;
+import com.didthereply.entity.Company;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

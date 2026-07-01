@@ -1,4 +1,4 @@
-package com.didthereply.Entity;
+package com.didthereply.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

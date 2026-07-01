@@ -1,4 +1,4 @@
-package com.didthereply.Entity;
+package com.didthereply.entity;
 
 public enum VoteStatus {
     HEARD_BACK,

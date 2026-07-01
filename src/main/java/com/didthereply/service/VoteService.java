@@ -1,10 +1,10 @@
-package com.didthereply.Service;
+package com.didthereply.service;
 
-import com.didthereply.Entity.Company;
-import com.didthereply.Entity.Vote;
-import com.didthereply.Entity.VoteStatus;
-import com.didthereply.Repository.CompanyRepository;
-import com.didthereply.Repository.VoteRepository;
+import com.didthereply.entity.Company;
+import com.didthereply.entity.Vote;
+import com.didthereply.entity.VoteStatus;
+import com.didthereply.repository.CompanyRepository;
+import com.didthereply.repository.VoteRepository;
 import com.didthereply.dto.VoteDto.VoteRequest;
 import com.didthereply.dto.VoteDto.StatsResponse;
 import org.springframework.stereotype.Service;

@@ -1,6 +1,6 @@
 package com.didthereply.controller;
 
-import com.didthereply.Service.VoteService;
+import com.didthereply.service.VoteService;
 import com.didthereply.dto.VoteDto.VoteRequest;
 import com.didthereply.dto.VoteDto.StatsResponse;
 import org.springframework.web.bind.annotation.*;

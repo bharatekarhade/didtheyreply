@@ -1,6 +1,6 @@
 package com.didthereply.dto;
 
-import com.didthereply.Entity.VoteStatus;
+import com.didthereply.entity.VoteStatus;
 
 public class VoteDto {
 
