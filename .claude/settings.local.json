@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw -q spring-boot:run)",
+      "Bash(/usr/libexec/java_home -V)",
+      "Read(//Library/Java/JavaVirtualMachines/**)",
+      "Read(//Users/bharat/.sdkman/candidates/**)",
+      "Read(//opt/homebrew/opt/**)"
+    ]
+  }
+}
