@@ -1,0 +1,17 @@
+target/
+build/
+.git
+.gitignore
+.gitattributes
+.idea
+.claude
+.vscode
+.settings
+.mvn/wrapper/maven-wrapper.jar
+*.iml
+*.iws
+*.ipr
+HELP.md
+README.md
+Dockerfile
+.dockerignore
